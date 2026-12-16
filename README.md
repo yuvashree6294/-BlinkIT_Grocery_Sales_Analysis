@@ -1,8 +1,8 @@
-# 🛒 BlinkIT Grocery Sales Analysis
+# BlinkIT Grocery Sales Analysis
 
 ### Data Cleaning | Exploratory Data Analysis | Business Insights
 
-## 📌 About the Project
+## About the Project
 
 The **BlinkIT Grocery Sales Analysis** project focuses on analysing grocery sales data to identify sales patterns, product performance, outlet performance and customer preferences.
 
@@ -10,7 +10,7 @@ The project uses Python and its data analysis libraries to clean, process and ex
 
 Through Exploratory Data Analysis (EDA) and data visualisation, the project identifies important business insights that can support better inventory planning, outlet management and data-driven decision-making.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Analyse overall grocery sales performance.
 - Identify the highest and lowest performing product categories.
@@ -21,7 +21,7 @@ Through Exploratory Data Analysis (EDA) and data visualisation, the project iden
 - Explore relationships between numerical variables and sales.
 - Present findings through meaningful visualisations.
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 | Technology | Purpose |
 |---|---|
@@ -32,7 +32,7 @@ Through Exploratory Data Analysis (EDA) and data visualisation, the project iden
 | Seaborn | Statistical visualisation |
 | Jupyter Notebook | Code execution and analysis |
 
-## 📂 Dataset Overview
+## Dataset Overview
 
 The project uses the BlinkIT Grocery Sales dataset in Excel format.
 
@@ -60,7 +60,7 @@ The dataset contains information about:
 - Sales
 - Rating
 
-## 🧹 Data Cleaning & Preprocessing
+## Data Cleaning & Preprocessing
 
 The following data preprocessing techniques were performed:
 
@@ -75,7 +75,7 @@ The following data preprocessing techniques were performed:
 - Missing Values: 0
 - Duplicate Records: 0
 
-## 📊 Exploratory Data Analysis
+## Exploratory Data Analysis
 
 The project explores sales performance across multiple business dimensions:
 
@@ -90,7 +90,7 @@ The project explores sales performance across multiple business dimensions:
 9. Correlation Analysis
 10. Outlet and Product Category Comparisons
 
-## 📈 Data Visualisations
+## Data Visualisations
 
 The following visualisations were generated using Matplotlib and Seaborn:
 
@@ -107,7 +107,7 @@ The following visualisations were generated using Matplotlib and Seaborn:
 - Correlation Heatmap
 - Sales Comparison Heatmaps
 
-## 🔍 Key Performance Indicators
+## Key Performance Indicators
 
 | Metric | Result |
 |---|---:|
@@ -120,7 +120,7 @@ The following visualisations were generated using Matplotlib and Seaborn:
 
 *Sales values are reported in the units provided by the dataset.*
 
-## 💡 Key Insights
+## Key Insights
 
 - **Top Product Category:** Fruits and Vegetables recorded the highest total sales of 178,124.08.
 - **Second Highest Category:** Snack Foods recorded total sales of 175,433.92.
@@ -131,7 +131,7 @@ The following visualisations were generated using Matplotlib and Seaborn:
 - **Customer Ratings:** Meat recorded the highest average rating of 4.02.
 - **Correlation Analysis:** The selected numerical variables showed very weak linear relationships with sales.
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 BlinkIT-Grocery-Sales-Analysis/
@@ -162,7 +162,7 @@ BlinkIT-Grocery-Sales-Analysis/
 └── README.md
 ```
 
-## ⚙️ How to Run the Project
+## How to Run the Project
 
 **Step 1:** Clone the repository.
 
@@ -186,7 +186,7 @@ pip install -r requirements.txt
 
 Make sure the dataset is placed in the correct folder and the dataset path in the code matches its location.
 
-## 📌 Conclusion
+## Conclusion
 
 The BlinkIT Grocery Sales Analysis project demonstrates how Python-based data analytics can transform raw retail data into meaningful business insights.
 
@@ -196,7 +196,7 @@ The findings provide a foundation for understanding retail sales performance and
 
 ---
 
-### 👩‍💻 Project Domain
+### Project Domain
 
 **Data Analytics**
 
